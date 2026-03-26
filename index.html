@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CASIO Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <!-- Header -->
+            <div class="header">
+                <div class="brand">CASIO</div>
+                <div class="model">Model 304</div>
+            </div>
+
+            <!-- Display -->
+            <div class="display-container">
+                <div id="display" class="display">0</div>
+                <div id="history" class="history"></div>
+            </div>
+
+            <!-- Function Button Row -->
+            <div class="buttons-group">
+                <button class="btn btn-function" onclick="functionKey('F1')">F1</button>
+                <button class="btn btn-function" onclick="functionKey('F2')">F2</button>
+                <button class="btn btn-function" onclick="functionKey('F3')">F3</button>
+                <button class="btn btn-function" onclick="functionKey('F4')">F4</button>
+                <button class="btn btn-function" onclick="functionKey('F5')">F5</button>
+            </div>
+
+            <!-- Main Buttons -->
+            <div class="buttons-group">
+                <button class="btn btn-special" onclick="shiftMode()">SHIFT</button>
+                <button class="btn btn-special" onclick="">OPTIN</button>
+                <button class="btn btn-special" onclick="">VARI</button>
+                <button class="btn btn-function-alt" onclick="">📊</button>
+            </div>
+
+            <div class="buttons-group">
+                <button class="btn btn-special" onclick="">MENU</button>
+                <button class="btn btn-operator" onclick="appendOperator('÷')">÷</button>
+                <button class="btn btn-operator" onclick="appendOperator('×')">×</button>
+                <button class="btn btn-operator" onclick="deleteLastChar()">DEL</button>
+            </div>
+
+            <!-- Number Pad -->
+            <div class="buttons-group">
+                <button class="btn" onclick="appendNumber('7')">7</button>
+                <button class="btn" onclick="appendNumber('8')">8</button>
+                <button class="btn" onclick="appendNumber('9')">9</button>
+                <button class="btn btn-operator" onclick="appendOperator('+')">+</button>
+                <button class="btn btn-operator" onclick="">★</button>
+            </div>
+
+            <div class="buttons-group">
+                <button class="btn" onclick="appendNumber('4')">4</button>
+                <button class="btn" onclick="appendNumber('5')">5</button>
+                <button class="btn" onclick="appendNumber('6')">6</button>
+                <button class="btn btn-operator" onclick="appendOperator('×')">×</button>
+                <button class="btn btn-operator" onclick="">◆</button>
+            </div>
+
+            <div class="buttons-group">
+                <button class="btn" onclick="appendNumber('1')">1</button>
+                <button class="btn" onclick="appendNumber('2')">2</button>
+                <button class="btn" onclick="appendNumber('3')">3</button>
+                <button class="btn btn-operator" onclick="appendOperator('+')">+</button>
+                <button class="btn btn-operator" onclick="appendOperator('-')">−</button>
+            </div>
+
+            <div class="buttons-group">
+                <button class="btn btn-wide" onclick="appendNumber('0')">0</button>
+                <button class="btn" onclick="appendOperator('.')">•</button>
+                <button class="btn" onclick="">x1...</button>
+                <button class="btn btn-operator" onclick="">[−]</button>
+                <button class="btn btn-equals" onclick="calculate()">=</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
